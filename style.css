@@ -1,0 +1,89 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+            background-image: url(photo_2025-03-08_01-53-56.jpg);
+          /*  background-size: cover;*/
+            
+        }
+
+ nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+           
+            border-bottom: 1px solid #ddd;
+     }
+
+.nav-left {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+     }
+
+.nav-left i {
+            font-size: 22px;
+            padding: 20px;
+            cursor: pointer;
+            color: black;
+      }
+
+ .nav-logo  {
+            height: 50px;
+        }
+
+ .nav-menu {
+            display: flex;
+            gap: 20px;
+            height: 35px;
+            background-color:#b0a39e(255, 255, 255);
+            
+        }
+
+.nav-menu a {
+            text-decoration: none;
+            color: black;
+            font-size: 22px;
+            font-weight: 500;
+            margin: 3px;
+        }
+
+.nav-menu a:hover {
+            color: #fefdfc;
+        }
+.logo{
+        font-family: "Sofia", sans-serif;
+         font-size: 30px;
+        font-size: 50px;
+        }
+ .div{
+    color: black;
+    width: 50%;
+    margin: 50px;
+    padding: 30px;
+    background: transparent;
+    width: 300px;
+
+
+ }
+ .n{
+    font-size: 50px;
+ }
+ button {
+       padding: 8px 30px;
+       border: 1px solid #060606;
+       background-color: transparent;
+       color: #000000;
+       border-radius: 4px;
+       cursor: pointer;
+       text-decoration: none;
+       
+       
+     }
+     
+     button:hover {
+       background-color: #000000;
+       color: #fff;
+     }

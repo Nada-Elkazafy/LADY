@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+    
+  /*  background-size: cover;*/
+  background-color:#e4dbd8;
+    
+  }
+  
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+   
+    border-bottom: 1px solid #898989;
+    
+  }
+  
+  .nav-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .nav-left i {
+    font-size: 22px;
+    padding: 20px;
+    cursor: pointer;
+    color: black;
+  }
+  
+  .nav-logo  {
+    height: 50px;
+  }
+  
+  .nav-menu {
+    display: flex;
+    gap: 20px;
+    height: 35px;
+    background-color:#b0a39e(255, 255, 255);
+   
+    
+  }
+  .nav-menu a {
+    text-decoration: none;
+    color: black;
+    font-size: 22px;
+    font-weight: 500;
+    margin: 3px;
+  }
+  
+  .nav-menu a:hover {
+    color: #c49464;
+  }
+  .logo{
+  font-family: "Sofia", sans-serif;
+  font-size: 30px;
+  font-size: 50px;
+  }
+  
+  
+  
+  
+  
+  .card-containe {
+    
+     grid-template-columns: repeat(4, 1fr);
+     gap: 20px;
+     padding: 20px;
+     justify-content: center;
+     display: flex;
+     
+    
+   }
+   
+   /* تصميم الكروت */
+   .card {
+    
+     background-color:rgb(255, 255, 255);
+     border: 1px solid #ddd;
+     border-radius: 5px;
+     padding: 15px;
+     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+     text-align: center;
+     width: 300px;
+     height: 350px;
+   }
+   
+   .card img {
+     width: 75%;
+     height: auto;
+     border-radius: 5px;
+   }
+   
+   .card h3 {
+     margin: 10px 0;
+     color: #6d5c74;
+     background-color: white;
+     gap: 10px;
+   }
+   
+   .card p {
+     color: #555;
+     font-weight: bold;
+     background-color: white;
+   }
+   .card:hover {
+     transform: translateY(-5px);
+     box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+   }
+   
+  
+  .new {
+    color: #e60023;
+    font-size: 20px;
+    font-weight: bold;
+    
+  }
+  
+   .all{
+    display: block;
+    z-index:auto;
+    margin: 10px ;
+  
+   }
+   .impProducts{
+    width: 300px;
+    height: 400px;
+    display: flex;
+    padding: 5px;
+    margin: 10px;
+    gap: 10px;
+    border-radius: 20px;
+    
+   }
+   .impProducts img{
+    width: 300px;
+    height: 400px;
+    border-radius: 20px;
+   }
+   .h2{
+    text-align: center;
+    font-size: 30px;
+    marker-mid: unset;
+    padding: 5px;
+    margin-top: 15px;
+    text-decoration: underline;
+   }
+   .seemore{
+    text-decoration: underline;
+    text-align: center;
+    padding-bottom: 10px;
+    margin-top: 5px;
+   }
+   .HairAct:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 30px 40px rgba(0, 0, 0, 0.2);
+  }
+  .card:hover img {
+    transform: scale(1.10);
+  }
+  .Hers:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 30px 40px rgba(0, 0, 0, 0.2);
+  }
+  
+  .Bubblzz:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 30px 40px rgba(0, 0, 0, 0.2);
+  }
+  
+  .Starville:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 30px 40px rgba(0, 0, 0, 0.2);
+  }
+  
